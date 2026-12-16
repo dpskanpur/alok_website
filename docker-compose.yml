@@ -1,13 +1,16 @@
 services:
   website:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     image: alok-website:latest
     container_name: alok_website
     restart: unless-stopped
     ports:
       - "3000:3000"
-    environment:
-      - NODE_ENV=production
-      - PORT=3000
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /app/.next/cache
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

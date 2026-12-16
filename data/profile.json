@@ -1,102 +1,100 @@
 {
   "name": "Alok Kumar Singh",
-  "handle": "aks2103",
-  "domain": "alokksingh.com",
-  "avatar": "/images/alok.jpg",
-  "title": "Engineering Leader — Cloud Platform & Security",
+  "avatar": "/images/alok-portrait.jpg",
+  "title": "Engineering Manager — Cloud Platform & Security",
   "company": "SADA, An Insight Company",
-  "location": "Chandigarh / Trivandrum, India",
-  "timezone": "Asia/Kolkata (UTC+5:30)",
+  "location": "Trivandrum, India",
   "resumeUrl": "https://flowcv.com/resume/fl37r5sdsr",
   "calendarUrl": "https://calendar.google.com/calendar/u/0/r?action=TEMPLATE&text=15-Min+Executive+Sync+with+Alok+Singh&details=Introductory+discussion+on+Cloud+Platform+Engineering,+Zero-Trust+Security,+SRE+or+AI+Automation.&add=aks2103@gmail.com",
   "status": {
-    "indicator": "active",
-    "text": "Leading Teams in Cloud Platform Engineering, Security & Agentic AI Automation",
-    "availability": "Open for Director of Platform Engineering, Practice Leadership & Executive Advisory"
+    "availability": "Open to Senior Engineering Manager and Director of Platform Engineering roles"
   },
   "bio": {
-    "headline": "Engineering Leader & Practice Builder driving Enterprise Cloud Modernization, Zero-Trust Security, and Agentic AI.",
-    "intro": "Engineering Leader at SADA (An Insight Company) leading cross-functional practices of 30+ engineers. I blend deep technical architecture in Google Cloud, SRE, and Agentic AI with strategic practice leadership: scaling talent, operationalizing delivery models, and partnering with C-suite executives to translate enterprise technology investments into measurable business expansion ($2M+ influenced, 98% on-time execution).",
-    "quote": "\"True practice leadership is where engineering rigor meets strategic business vision: building repeatable architectures, empowering autonomous high-trust teams, and pioneering AI-driven velocity to turn complex technology challenges into durable competitive advantages.\""
+    "intro": "I manage a 30+ person Platform Engineering, Cloud Security and SRE team at SADA, An Insight Company. Since 2022 my teams have delivered 40+ enterprise Google Cloud projects, 98% of them on time. I came up through support, SRE and architecture, so I still review designs, run incident retros and work with client CTOs on migration, security and cost.",
+    "quote": "Good platforms make teams faster without making them less safe."
   },
   "leadershipPrinciples": [
     {
       "number": "01",
-      "title": "Autonomous High-Trust Pods",
-      "subtitle": "Decentralized Execution with Clear Guardrails",
-      "description": "Structure cross-functional engineering pods with end-to-end ownership. Replace bureaucratic ticketing queues with automated self-service developer platforms and standardized IaC guardrails, enabling 30+ engineers to ship with velocity and autonomy."
+      "title": "Small teams with clear ownership",
+      "subtitle": "Pods that own delivery end to end",
+      "description": "I organise engineers into small pods that own a client or platform area end to end, backed by shared Terraform modules and CI/CD templates so they don't wait on tickets."
     },
     {
       "number": "02",
-      "title": "Reliability as a Core Product",
-      "subtitle": "SRE Rigor & Blameless Cultural Safety",
-      "description": "Operationalize SRE discipline across enterprise deliveries: objective SLIs/SLOs, automated self-healing, and blameless post-mortems that convert critical production incidents into permanent organizational immunity."
+      "title": "Reliability is part of the product",
+      "subtitle": "SLOs, runbooks and blameless retros",
+      "description": "Every delivery ships with SLOs, alerting and runbooks. After an incident we run a blameless retro and fix the cause, not just the symptom."
     },
     {
       "number": "03",
-      "title": "Applied AI & Operational Velocity",
-      "subtitle": "Eliminating Repetitive Toil via Intelligent Agents",
-      "description": "Pioneer applied agentic AI pipelines for telemetry log synthesis, automated root-cause analysis, and safe remediation runbooks — boosting practice engineering throughput by +30% and freeing engineers to solve high-value problems."
+      "title": "Automate the repetitive work",
+      "subtitle": "Scripts, templates and AI where they help",
+      "description": "Reusable automation templates and AI-assisted incident triage raised team throughput by about 30% and gave engineers more time for design work."
     },
     {
       "number": "04",
-      "title": "People Sponsorship & Talent Bench",
-      "subtitle": "Cultivating Leads into Strategic Principals",
-      "description": "Build resilient, high-retention engineering organizations by investing in deliberate sponsorship, clear engineering career ladders, and aligning individual technical aspirations directly with multi-million dollar business outcomes."
+      "title": "Grow the people who grow the team",
+      "subtitle": "Mentoring leads and clear career paths",
+      "description": "I mentor tech leads, use a clear career ladder from engineer to principal, and tie each person's growth goals to the work the team actually needs."
     }
   ],
   "metrics": [
-    { "label": "Engineers Led Across Platform & Security Practice", "value": "30+" },
-    { "label": "Enterprise Client Deliveries (98% On-Time)", "value": "40+" },
-    { "label": "Velocity Boost via Agentic AI & Automation", "value": "+30%" },
-    { "label": "Strategic Modernization Pipelines Influenced", "value": "$2M+" }
+    {
+      "label": "Engineers led across Platform, Security and SRE",
+      "value": "30+"
+    },
+    {
+      "label": "Enterprise projects delivered, 98% on time",
+      "value": "40+"
+    },
+    {
+      "label": "Workloads migrated to Google Cloud",
+      "value": "100+"
+    },
+    {
+      "label": "Annual cloud savings for clients",
+      "value": "$250K+"
+    }
   ],
   "certifications": [
     {
       "title": "Google Cloud Professional Cloud Architect",
       "issuer": "Google Cloud",
       "code": "GCP-PCA",
-      "category": "Architecture",
-      "color": "#4285F4",
       "verificationUrl": "https://www.linkedin.com/in/aks2103/details/certifications/"
     },
     {
       "title": "Google Cloud Professional Cloud Security Engineer",
       "issuer": "Google Cloud",
       "code": "GCP-PCSE",
-      "category": "Security",
-      "color": "#EA4335",
       "verificationUrl": "https://www.linkedin.com/in/aks2103/details/certifications/"
     },
     {
       "title": "Google Cloud Associate Cloud Engineer",
       "issuer": "Google Cloud",
       "code": "GCP-ACE",
-      "category": "Cloud Operations",
-      "color": "#34A853",
       "verificationUrl": "https://www.linkedin.com/in/aks2103/details/certifications/"
     },
     {
       "title": "New Relic Advanced Practitioner",
       "issuer": "New Relic",
       "code": "NR-OBS",
-      "category": "Observability",
-      "color": "#0078D4",
-      "verificationUrl": "https://www.linkedin.com/in/aks2103/details/certifications/"
-    },
-    {
-      "title": "LIC Golden Jubilee Scholarship Award",
-      "issuer": "National Top 10 Recipient",
-      "code": "HONOR",
-      "category": "Academic Distinction",
-      "color": "#FBBC05",
       "verificationUrl": "https://www.linkedin.com/in/aks2103/details/certifications/"
     }
   ],
-  "socials": [
-    { "platform": "LinkedIn", "handle": "in/aks2103", "url": "https://www.linkedin.com/in/aks2103/", "icon": "linkedin" },
-    { "platform": "Resume", "handle": "FlowCV Resume", "url": "https://flowcv.com/resume/fl37r5sdsr", "icon": "file-text" },
-    { "platform": "Email", "handle": "aks2103@gmail.com", "url": "mailto:aks2103@gmail.com", "icon": "mail" },
-    { "platform": "Phone", "handle": "+91 9389232352", "url": "tel:9389232352", "icon": "phone" }
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "school": "APJ Abdul Kalam Technical University",
+      "years": "2013 — 2015",
+      "note": "First Division · LIC Golden Jubilee Scholarship (one of 10 national recipients)"
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "school": "CSJM University / UIET",
+      "years": "2008 — 2011",
+      "note": "First Division"
+    }
   ]
 }

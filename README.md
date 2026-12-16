@@ -1,49 +1,47 @@
-# Alok's Minimalist & Nerd-Designer Portfolio
+# alokksingh.com
 
-A minimalist, content-focused, two-color (Stark Black + Electric Blue) personal portfolio, hobby showcase, and live telemetry hub built with **Next.js 15**, **React 19**, **Tailwind CSS**, and **Framer Motion**.
+Personal site of Alok Kumar Singh. Built with Next.js 16, React 19, Tailwind CSS 3 and TypeScript.
 
----
-
-## ⚡ Quick Start
+## Run it
 
 ```bash
-# Run local development server (starts on http://localhost:3000)
-npm run dev
-
-# Build for production
-npm run build
-
-# Start production server
-npm run start
+npm install
+npm run dev        # http://localhost:3005
+npm run build      # production build
+npm run typecheck  # TypeScript check
 ```
 
----
+Docker: `docker compose up --build` serves the production build on port 3000.
 
-## 🎨 Design System
+## Edit content
 
-- **Background**: Pure White (`#FFFFFF` / `#FAFAFA`)
-- **Two-Color System**:
-  - **Base**: Stark Jet Black (`#09090B` / `#000000`) for typography, hard grid borders, and UI structure.
-  - **Accent**: Electric Blueprint Blue (`#0055FF`) for live terminal telemetry, command prompts, highlights, and active states.
-- **Nerd-Designer Elements**: Monospace metadata, live IST timezone clock, keyboard shortcuts (`⌘K` command palette), technical architecture breakdowns, and zero visual bloat.
+All text lives in `data/` and `lib/site.ts`, so most updates need no React changes.
 
----
-
-## 📂 Easy Content Customization
-
-You can update any content without touching React code:
-
-| File | Content Controlled |
+| File | What it controls |
 |---|---|
-| [`data/profile.json`](./data/profile.json) | Bio, handle, title, live status, metrics, social links |
-| [`data/projects.json`](./data/projects.json) | Portfolio projects, architecture notes, benchmarks, code snippets, GitHub links |
-| [`data/hobbies.json`](./data/hobbies.json) | Reading list with takeaways & ratings, hardware/dotfiles specs, focus playlists, side obsessions |
-| [`data/now.json`](./data/now.json) | Real-time changelog of what you're currently building, learning, and doing |
-| [`data/stack.json`](./data/stack.json) | Technical skills matrix & curated Unix terminal commands |
-| [`data/experience.json`](./data/experience.json) | Career history, milestones, and education |
+| `data/profile.json` | Name, title, availability line, bio, hero stats, leadership principles, certifications, education, resume and calendar links |
+| `data/projects.json` | The "Selected initiatives" cards |
+| `data/experience.json` | Career timeline |
+| `data/stack.json` | Competency tags in the About section |
+| `lib/site.ts` | Site URL, email, phone, LinkedIn |
+| `public/images/` | Portrait (`alok-portrait.jpg`) and social preview image (`alok.jpg`) |
 
----
+## Folder structure
 
-## ⌘ Keyboard Navigation
+```
+app/                 Next.js app router: layout, page, icon, sitemap, robots, global CSS
+components/
+  layout/            Header and Footer
+  sections/          One file per page section (Hero, Leadership, Work, About, Experience, Contact)
+  ui/                Small shared pieces (section heading, theme toggle, copy button, icons, scroll reveal)
+data/                Site content as JSON
+lib/                 Shared constants
+public/images/       Images
+```
 
-- Press `⌘K` or `Ctrl+K` from anywhere on the site to trigger the fast interactive Command Menu.
+## Security
+
+- Security headers (CSP, HSTS, frame blocking, nosniff, referrer and permissions policies) are set in `next.config.mjs`.
+- No server endpoints: the site is fully static, so there is nothing to abuse.
+- Docker runs as a non-root user with a read-only filesystem and no extra capabilities.
+- Run `npm audit` after updating dependencies.

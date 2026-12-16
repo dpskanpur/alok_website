@@ -2,88 +2,90 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #0a0a0a;
-}
-
 html {
   scroll-behavior: smooth;
-  color-scheme: light;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background-color: var(--background);
-  color: var(--foreground);
-  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Subtle noise texture */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
 }
 
 ::selection {
-  background-color: #000000;
-  color: #ffffff;
+  background: #ff6b2b;
+  color: #fff;
 }
 
-/* Crisp subtle grid */
-.bg-bw-grid {
-  background-size: 32px 32px;
-  background-image: 
-    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ff6b2b; border-radius: 99px; }
+
+/* Reveal on scroll (only hidden once JS has marked the page ready) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.js .reveal.in { opacity: 1; transform: none; }
+.d1 { transition-delay: 0.08s; }
+.d2 { transition-delay: 0.16s; }
+.d3 { transition-delay: 0.24s; }
+.d4 { transition-delay: 0.32s; }
+
+/* Nav underline */
+.nl { position: relative; }
+.nl::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: currentColor;
+  transition: width 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.nl:hover::after { width: 100%; }
+
+/* Shimmer button */
+.shimmer { position: relative; overflow: hidden; }
+.shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.18);
+  transform: skewX(-20deg);
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.shimmer:hover::after { left: 160%; }
+
+/* Card hover lift */
+.card-h { transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.18s; }
+.card-h:hover { transform: translateY(-4px); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .card-h:hover { transform: none; }
+  .shimmer::after { display: none; }
 }
 
-/* Minimalist B&W Scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #ffffff;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #d4d4d8;
-  border-radius: 0px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #000000;
-}
-
-/* Executive Recruiter Print / PDF Export Styles (Cmd + P) */
 @media print {
-  body {
-    background: #ffffff !important;
-    color: #000000 !important;
-    font-size: 11pt !important;
-  }
-
-  header,
-  nav,
-  button,
-  kbd,
-  footer button,
-  .no-print {
-    display: none !important;
-  }
-
-  section {
-    padding-top: 1.5rem !important;
-    padding-bottom: 1.5rem !important;
-    border-bottom: 1px solid #e4e4e7 !important;
-    break-inside: avoid;
-  }
-
-  a {
-    text-decoration: none !important;
-    color: #000000 !important;
-  }
-
-  .shadow-xs,
-  .shadow-sm,
-  .shadow-md {
-    box-shadow: none !important;
-  }
+  header, nav, button, .no-print { display: none !important; }
+  body::before { display: none; }
+  section { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; break-inside: avoid; }
+  a { text-decoration: none !important; color: #000 !important; }
 }

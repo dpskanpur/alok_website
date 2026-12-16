@@ -1,13 +1,26 @@
+# Only the website source should go into the image
 node_modules
 .next
 .git
 .gitignore
-README.md
-Dockerfile
 .dockerignore
+Dockerfile
+docker-compose.yml
+README.md
+*.md
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .DS_Store
+
+# Secrets and local env files
+.env*
 *.pem
-.env*.local
+*.key
+credentials.json
+token.json
+
+# Unrelated tools kept in this folder
+gmail_alok/
+NewsIO/
+__pycache__/

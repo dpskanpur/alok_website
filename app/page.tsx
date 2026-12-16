@@ -1,45 +1,27 @@
-"use client";
-
-import { useState } from "react";
-import Header from "@/components/Header";
-import CommandPalette from "@/components/CommandPalette";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import RevealObserver from "@/components/ui/RevealObserver";
 import Hero from "@/components/sections/Hero";
-import LeadershipSection from "@/components/sections/LeadershipSection";
-import WorkSection from "@/components/sections/WorkSection";
-import ExperienceSection from "@/components/sections/ExperienceSection";
-import StackSection from "@/components/sections/StackSection";
-import ContactSection from "@/components/sections/ContactSection";
-import Footer from "@/components/Footer";
+import Leadership from "@/components/sections/Leadership";
+import Work from "@/components/sections/Work";
+import About from "@/components/sections/About";
+import Experience from "@/components/sections/Experience";
+import Contact from "@/components/sections/Contact";
 
 export default function Home() {
-  const [isCommandOpen, setIsCommandOpen] = useState(false);
-
   return (
-    <div className="min-h-screen bg-white text-black selection:bg-black selection:text-white flex flex-col items-center">
-      {/* Centered Content Container */}
-      <div className="w-full max-w-5xl flex flex-col min-h-screen">
-        {/* Top Sticky Header */}
-        <Header onOpenCommand={() => setIsCommandOpen(true)} />
-
-        {/* ⌘K Interactive Command Palette Modal */}
-        <CommandPalette 
-          isOpen={isCommandOpen} 
-          onClose={() => setIsCommandOpen(false)} 
-        />
-
-        {/* Main Content Sections */}
-        <main className="flex-1">
-          <Hero />
-          <LeadershipSection />
-          <WorkSection />
-          <ExperienceSection />
-          <StackSection />
-          <ContactSection />
-        </main>
-
-        {/* Footer */}
-        <Footer />
-      </div>
+    <div className="relative z-10">
+      <Header />
+      <main id="main">
+        <Hero />
+        <Leadership />
+        <Work />
+        <About />
+        <Experience />
+        <Contact />
+      </main>
+      <Footer />
+      <RevealObserver />
     </div>
   );
 }
